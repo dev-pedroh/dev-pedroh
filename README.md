@@ -1,9 +1,9 @@
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=dev-pedroh&show_icons=true&theme=dracula&locale=en&hide_border=false&cache_seconds=86400"
-    height="150"
-    alt="GitHub stats"
-  />
+  src="https://streak-stats.demolab.com?user=dev-pedroh&theme=dracula&hide_border=false"
+  height="150"
+  alt="GitHub streak"
+/>
 </div>
 
 <div align="center">
